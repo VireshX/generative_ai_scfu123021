@@ -1,0 +1,77 @@
+ACTIVITY 7 — COMPARE LOCAL VS COLAB VS API
+
+Objective:
+To compare different approaches for running an LLM: locally using Ollama, using Google Colab, and using an API/Inference Provider.
+
+1. If you had an 8 GB RAM laptop with no GPU, which approach would you pick?
+
+For an 8 GB RAM laptop with no GPU, I would choose API-based inference for using larger LLMs. 
+The model runs on the provider's servers, so my laptop does not need to have a powerful GPU or large amount of memory.
+
+For learning and experimenting, I can still use a small model locally with Ollama.
+
+2. Which approach is most private?
+
+Local inference provides the most direct control over data because the model can run completely on my own computer.
+
+With Google Colab and API-based inference, the data is processed on remote cloud infrastructure.
+
+3. Which approach is most scalable?
+
+Cloud-based approaches such as Google Colab and API inference are generally more scalable than running a model locally.
+
+API-based inference can be especially useful for applications that need to serve many users because the provider manages 
+the computing infrastructure.
+
+4. When would you choose local over cloud?
+
+I would choose local inference when:
+
+- The data is sensitive.
+- Internet access is unavailable or unreliable.
+- The model is small enough for my computer.
+- I want to experiment with local LLMs.
+- I want more control over the environment.
+
+5. When would you choose cloud/API over local?
+
+I would choose cloud/API inference when:
+
+- My computer does not have enough RAM or GPU power.
+- I need to use a larger model.
+- I need more computing resources.
+- I want to build an application for multiple users.
+- I do not want to manage the model hardware myself.
+
+COMPARISON:
+
+Local (Ollama):
+- Model runs on my own computer.
+- Can work without internet after downloading the model.
+- Provides strong control over data.
+- Limited by my computer's hardware.
+
+Google Colab:
+- Model runs on Google's cloud infrastructure.
+- Can provide access to GPUs.
+- Useful when my laptop does not have a powerful GPU.
+- Requires an internet connection.
+
+API / Inference Provider:
+- Model runs on the provider's servers.
+- No need to download or manage the model locally.
+- Easy to integrate with applications.
+- Requires internet and may have usage costs or limits.
+
+CONCLUSION:
+
+Local Ollama, Google Colab, and API-based inference have different advantages.
+
+Local inference is useful for privacy, offline use, and learning how LLMs work on personal hardware.
+
+Google Colab is useful when cloud GPU resources are needed for experimentation.
+
+API-based inference is useful when I want to access larger models and integrate LLM capabilities into applications without managing the model infrastructure myself.
+
+For an 8 GB RAM laptop without a GPU, API-based inference would generally be a practical option for larger models, while small models can still be run locally for learning and experimentation.
+

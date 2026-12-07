@@ -1,0 +1,23 @@
+My System:
+
+RAM: 15.73 GB
+Available RAM: 8.66 GB
+GPU: No CUDA GPU detected
+OS: Windows 11
+1. Which model should I choose?
+4B FP16: ~8 GB → ⚠️ Too tight
+4B INT4: ~2 GB → ✅ Best choice
+7B INT4: ~3.5 GB → ⚠️ Possible, but CPU inference may be slow
+
+Choice: 4B INT4, because it uses less memory and leaves room for the OS and inference overhead.
+
+2. What else uses memory?
+KV cache
+Activations
+PyTorch/Transformers
+Temporary buffers
+Operating system and other applications
+
+3. Is quantization always safer?
+No. Quantization reduces memory usage, but very low precision can reduce model accuracy or output quality. 
+Therefore, it is a trade-off between memory, speed, and quality.

@@ -1,0 +1,58 @@
+Activity 5 — Run an LLM Locally Using Ollama
+
+Objective:
+To install Ollama and run a Large Language Model locally on a computer without using a cloud-based LLM API.
+
+Tools Used:
+
+* Ollama
+* Llama 3.2 3B
+* Windows Command Prompt / PowerShell
+
+Steps Performed:
+
+1. Checked Ollama installation
+
+Command:
+ollama --version
+
+2. Downloaded the model
+
+Command:
+ollama pull llama3.2:3b
+
+3. Ran the model locally
+
+Command:
+ollama run llama3.2:3b
+
+4. Tested the model
+
+Prompt:
+Explain Artificial Intelligence in simple words.
+
+The model generated the response directly on my computer.
+
+Observations:
+
+1. Does the model need internet after downloading?
+
+No. After downloading the model, it can perform inference locally without an internet connection.
+
+2. Where is inference actually happening?
+
+Inference is happening on my local computer using the available CPU/GPU and system memory.
+
+3. Is any data leaving my machine?
+
+For local inference, the prompt and response are processed on my computer rather than being sent to a cloud LLM API.
+
+4. What happens if the model is too large for your memory?
+
+If the model requires more memory than the computer has available, it may fail to load, run very slowly, or cause heavy memory usage. Smaller or quantized models are better for computers with limited memory.
+
+Conclusion:
+
+Ollama allows us to run an LLM locally on our computer. After downloading the model, it can generate responses without requiring internet access for inference. Local LLMs provide more control over data and allow us to experiment with AI models without continuously using a cloud API.
+
+
